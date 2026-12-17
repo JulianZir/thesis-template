@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "deny": [
+      "Read({{VAULT_RULE}}/**)",
+      "Edit({{VAULT_RULE}}/**)",
+      "Read({{IMAGE_RULE}}/**)",
+      "Edit({{IMAGE_RULE}}/**)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "denyRead": ["{{VAULT_PATH}}", "{{IMAGE_PATH}}"]
+    }
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          { "type": "command", "command": "sh \"$CLAUDE_PROJECT_DIR/.claude/hooks/block_vault.sh\"" }
+        ]
+      }
+    ]
+  }
+}

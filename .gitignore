@@ -1,0 +1,47 @@
+# Internal notes: own repository inside internal/, never part of the replication package
+/internal/
+
+# Data: never commit, except small public files in data/public/
+*.csv
+*.tsv
+*.dta
+*.sav
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.rda
+*.parquet
+*.feather
+*.zip
+!data/public/*.csv
+data/raw/*
+data/fake/*
+!data/*/.gitkeep
+
+# Results that can be recreated
+output/*
+!output/.gitkeep
+
+# Local settings
+.Renviron
+.claude/settings.local.json
+.cache/
+
+# R, LaTeX, system
+.Rhistory
+.Rproj.user/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+paper/main.pdf
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+#!/bin/sh
+# Refuses commits with data files (exception: small public csv files in data/public/) or internal notes.
+blocked=$(git diff --cached --name-only --diff-filter=AMR |
+  grep -iE '(\.(dta|sav|por|csv|tsv|xlsx|xls|rds|rdata|rda|parquet|feather|zip)$|^internal/)' |
+  grep -vE '^data/public/[^/]+\.csv$')
+if [ -n "$blocked" ]; then
+  echo "COMMIT BLOCKED: these files must not be committed:"
+  echo "$blocked"
+  exit 1
+fi

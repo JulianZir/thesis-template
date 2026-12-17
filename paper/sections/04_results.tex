@@ -1,0 +1,24 @@
+\section{Results}
+\label{sec:results}
+% EXAMPLE, replace: number from the code, table and figure with caption, label and notes
+The effect is \effectMain{} (\cref{tab:main}). \Cref{fig:outcome} shows the outcome over time.
+
+\begin{table}[htbp]
+  \centering
+  \begin{threeparttable}
+    \caption{Main results}
+    \label{tab:main}
+    \input{tables/main}
+    \begin{tablenotes}[flushleft]\footnotesize
+      \item \textit{Notes:} Invented data.
+    \end{tablenotes}
+  \end{threeparttable}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \caption{Outcome over time}
+  \label{fig:outcome}
+  \includegraphics[width=\linewidth]{fig_outcome}
+  \figurenotes{\textit{Notes:} Invented data.}
+\end{figure}

@@ -1,0 +1,5 @@
+# Copy to .Renviron (not in Git) and restart R.
+# Folder with the real data; leave data/raw if the data are not restricted
+DATA_DIR=data/raw
+# TRUE = synthetic data from data/fake, FALSE = real data
+USE_FAKE_DATA=TRUE

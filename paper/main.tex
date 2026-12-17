@@ -1,0 +1,35 @@
+\documentclass[12pt,a4paper]{article}
+\newif\ifthesismode
+\thesismodetrue   % true: with cover page, lists and declaration of authorship
+\input{preamble}
+\InputIfFileExists{numbers.tex}{}{}
+
+\begin{document}
+\ifthesismode
+  \input{sections/00_titlepage}
+  \pagenumbering{Roman}
+  \tableofcontents
+  \listoftables
+  \listoffigures
+  \clearpage
+  \newcounter{romanpage}\setcounter{romanpage}{\value{page}}
+  \pagenumbering{arabic}
+\fi
+
+\input{sections/01_introduction}
+\input{sections/02_theory}
+\input{sections/03_data_method}
+\input{sections/04_results}
+\input{sections/05_conclusion}
+
+\clearpage
+\phantomsection   % so that the link in the table of contents lands here
+\printbibliography[title={\thesisreferences},heading=bibintoc]
+
+\ifthesismode
+  \clearpage
+  \pagenumbering{Roman}\setcounter{page}{\value{romanpage}}
+  \InputIfFileExists{sections/appendix}{}{}
+  \IfFileExists{sections/declaration.pdf}{\includepdf[pages=-]{sections/declaration.pdf}}{}
+\fi
+\end{document}

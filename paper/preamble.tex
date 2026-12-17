@@ -1,0 +1,40 @@
+% ---- Data of the cover page ----
+\newcommand{\thesistitle}{Title of the Thesis}
+\newcommand{\thesisauthor}{Name}
+\newcommand{\thesisuniversity}{University}
+\newcommand{\thesisfaculty}{Faculty, Chair}
+\newcommand{\thesistype}{Bachelor Thesis}
+\newcommand{\thesisprogram}{Degree program}
+\newcommand{\thesisid}{Student ID}
+\newcommand{\thesisemail}{E-mail}
+\newcommand{\thesisexaminer}{Examiner}
+\newcommand{\thesissupervisor}{Supervisor}
+\newcommand{\thesisdate}{Submission date}   % a fixed date, not \today
+\newcommand{\thesisreferences}{References}
+
+% ---- Page and fonts: adjust to the guideline of the chair ----
+\usepackage[left=3cm,right=2.5cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage[onehalfspacing]{setspace}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman,english]{babel}   % the last language is the language of the thesis
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{csquotes}
+
+% ---- Tables and figures ----
+\usepackage{graphicx,xcolor,booktabs,threeparttable,float,pdfpages}
+\usepackage[labelfont=bf,font=small]{caption}
+\graphicspath{{figures/}}
+\newcommand{\figurenotes}[1]{\par\vspace{4pt}\noindent\parbox{\linewidth}{\footnotesize #1}}
+\newcommand{\ph}[1]{\textcolor{red}{\textbf{[#1]}}}   % placeholder for an open number
+
+% ---- Bibliography: biber in Overleaf, bibtex where biber does not run (tools/compile.sh) ----
+\providecommand{\bibbackend}{biber}
+\usepackage[backend=\bibbackend,style=authoryear,natbib=true,maxcitenames=2,uniquelist=false,uniquename=false,
+            doi=false,isbn=false,eprint=false]{biblatex}
+\addbibresource{references.bib}
+
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
