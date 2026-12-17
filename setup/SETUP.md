@@ -33,7 +33,7 @@ Höchstens vier Fragen auf einmal, wo möglich als Auswahl. Was die Person nicht
 3. Kenntnisse in R, Git und LaTeX
 4. **Daten:** offen oder zugangsbeschränkt/personenbezogen? Bei beschränkten Daten jetzt `setup/vault/VAULT.md` lesen und durchführen, **bevor** Daten auf den Rechner kommen.
 5. **Vorbild-Paper:** zwei bis drei, am besten vom Lehrstuhl oder zum gleichen Thema. Sie legen fest, wie viel geprüft wird. Hat die Person keine, such welche heraus und schlag sie mit Link vor.
-6. Schreiben in Overleaf oder lokal? Zotero vorhanden?
+6. Schreiben in Overleaf (Standard: die Instanz der eigenen Uni, an der TU Dresden die des ZIH) oder lokal? Zotero vorhanden?
 
 **Standard sind R und LaTeX.** Bei Python, Stata oder Word erklärst du, was dann entfällt, und passt an:
 - Python/Stata: gleicher Aufbau von `code/`, gleiche Ausgaben (`tables/*.tex`, `numbers.tex`, `figures/*.pdf`). `renv` entfällt, stattdessen `requirements.txt` bzw. eine Liste der Pakete mit Version.

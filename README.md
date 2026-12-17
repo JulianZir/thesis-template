@@ -1,6 +1,6 @@
 # Abschluss- oder Seminararbeit mit Claude Code
 
-Eine fertige Arbeitsumgebung für empirische Arbeiten: R für die Analyse, LaTeX (gern in Overleaf) für den Text, Zotero für die Literatur. Claude hilft bei Code, Prüfung und Organisation. **Die Arbeit schreibst du selbst.**
+Eine fertige Arbeitsumgebung für empirische Arbeiten: R für die Analyse, LaTeX (am besten im Overleaf deiner Uni) für den Text, Zotero für die Literatur. Claude hilft bei Code, Prüfung und Organisation. **Die Arbeit schreibst du selbst.**
 
 ## So geht es los
 
